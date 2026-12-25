@@ -1,0 +1,6 @@
+{
+  "name": "Primus Game Asset Passport",
+  "description": "Privacy-preserving cross-game asset and rank proofs powered by Primus zkTLS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

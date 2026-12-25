@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #111322;
+  --color-canvas-elevated: #171a2d;
+  --color-surface: #1d2138;
+  --color-surface-hover: #242945;
+  --color-border-subtle: #2e3456;
+  --color-border-strong: #404875;
+  --color-ink: #f4f5fa;
+  --color-ink-muted: #a3a9c9;
+  --color-ink-dim: #737a9e;
+  --color-lime: #c8f135;
+  --color-lime-hover: #d6fa57;
+  --color-lime-ink: #111322;
+  --color-cyan-signal: #38bdf8;
+  --color-amber-signal: #f59e0b;
+  --color-rose-signal: #fb7185;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #111322;
+  color: #f4f5fa;
+}
+
+html,
+body {
+  background-color: #111322;
+  color: #f4f5fa;
+  overflow-x: hidden;
+}
+
+/* Subtle architectural drafting grid for the canvas */
+.bg-drafting-grid {
+  background-image:
+    linear-gradient(to right, rgba(163, 169, 201, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(163, 169, 201, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Tactile trading-card hard offset shadows (arcade / collector physicality) */
+.shadow-tactile {
+  box-shadow: 4px 4px 0 0 #070812;
+}
+
+.shadow-tactile-lg {
+  box-shadow: 6px 6px 0 0 #070812;
+}
+
+.shadow-tactile-lime {
+  box-shadow: 4px 4px 0 0 #7f9c14;
+}
+
+/* Subtle embossed micro-stripe pattern for passport card headers */
+.passport-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(200, 241, 53, 0.06),
+    rgba(200, 241, 53, 0.06) 2px,
+    transparent 2px,
+    transparent 10px
+  );
+}
+
+/* Headline balance to eliminate orphan trailing words */
+.text-balance {
+  text-wrap: balance;
+}
